@@ -9,6 +9,8 @@ compatibility_date = "2026-10-20"
 crons = ["*/5 * * * *"]
 
 [vars]
+INSTABOX_API_KEY = "ibk_y7dejcc7vstb7aeiezy3xcbbh6qt72uh7jqgrrc26eyhieaqvnhq"
+TOKEN = "5249"
 # 非密钥的配置；INSTABOX_API_KEY（以及多账号的 _2、_3 …）用 `npx wrangler secret put ...` 存
 # INSTABOX_MACHINE 留空 = 保活该 key 名下所有机器
 INSTABOX_MACHINE = ""
